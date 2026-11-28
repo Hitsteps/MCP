@@ -9,10 +9,12 @@ Hitsteps exposes a hosted MCP server for analytics and website operations:
 https://www.hitsteps.com/mcp/
 ```
 
-The current registry metadata release is `1.1.6`. This repository is
-intentionally small: it contains public registry metadata and setup notes, not
-the production Hitsteps PHP service, private OAuth keys, reviewer accounts,
-customer data, or deployment credentials.
+This repository provides public metadata and setup notes for Hitsteps MCP
+`1.2.0`. The hosted server offers 105 tools (66 read tools and 39 write tools).
+
+Analyze traffic and conversions, build Segments and Funnels, track Mentions,
+and manage uptime monitors and alerts. Use `lookup_help` to find answers in the
+published Hitsteps guides, support FAQ, and current plan information.
 
 ## Install
 
@@ -57,7 +59,7 @@ MCP registries and galleries. It declares:
 - remote endpoint: `https://www.hitsteps.com/mcp/`
 - icon: `https://www.hitsteps.com/favicon.png`
 - documentation: `https://www.hitsteps.com/plugin/?type=mcp`
-- current metadata version: `1.1.6`
+- metadata version: `1.2.0`
 
 The `com.hitsteps/analytics-operations` name is domain-authenticated. Keep
 this identity unless Hitsteps intentionally publishes a second
